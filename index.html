@@ -1,0 +1,379 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mariano Fajardo Islas — Full Stack Developer Jr. Portafolio profesional: Vue, React, Node.js y desarrollo de aplicaciones web." />
+  <meta name="author" content="Mariano Fajardo Islas" />
+  <meta property="og:title" content="Mariano Islas — Full Stack Developer Jr" />
+  <meta property="og:description" content="Ingeniero en Desarrollo y Gestión de Software. Frontend, Full Stack y automatización." />
+  <meta property="og:type" content="website" />
+  <title>Mariano Islas — Full Stack Developer Jr</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Figtree:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#inicio">Mariano<span>.</span>Fajardo Islas</a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#stack">Stack</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="nav__cta" href="assets/docs/CV-Mariano-Islas.pdf" download>Descargar CV</a>
+    <button class="nav__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" id="navToggle">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="nav__mobile" id="navMobile" hidden>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#stack">Stack</a>
+    <a href="#contacto">Contacto</a>
+    <a href="assets/docs/CV-Mariano-Islas.pdf" download>Descargar CV</a>
+  </div>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero__content">
+        <p class="hero__label">Disponible para oportunidades</p>
+        <h1 class="hero__name">Mariano<br /><em>Fajardo Islas</em></h1>
+        <p class="hero__role">Full Stack Developer Jr</p>
+        <p class="hero__lead">
+          Ingeniero en Desarrollo y Gestión de Software. Construyo aplicaciones web funcionales con Vue, React y Node.js — listo para aportar en equipos de Frontend, Full Stack o Soporte de Aplicaciones.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn--ghost" href="#contacto">Contactar</a>
+        </div>
+        <div class="hero__meta">
+          <div>
+            <strong>Ubicación</strong>
+            Romero Rubio Venustiano Carranza, CDMX 
+          </div>
+          <div>
+            <strong>Enfoque</strong>
+            Frontend · Full Stack · Automatización
+          </div>
+          <div>
+            <strong>Idiomas</strong>
+            Español · Inglés intermedio
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <img
+          src="assets/images/mariano.jpg"
+          alt="Retrato profesional de Mariano Fajardo Islas"
+          width="900"
+          height="1100"
+        />
+        <span class="hero__badge">Open to work</span>
+      </div>
+    </section>
+
+    <section class="section" id="sobre-mi">
+      <div class="reveal">
+        <p class="section__eyebrow">01 — Perfil</p>
+        <h2 class="section__title">Sobre mí</h2>
+        <div class="about__grid">
+          <div class="about__text">
+            <p>
+              Soy <strong>recién egresado</strong> de Ingeniería en Desarrollo y Gestión de Software por la Universidad Tecnológica de Xicotepec de Juárez (2022–2026), con experiencia en desarrollo web y soporte TI.
+            </p>
+            <p>
+              Me interesa crear interfaces claras, APIs sólidas y soluciones que resuelvan problemas reales. He trabajado en entornos corporativos (Xcaret) y en proyectos universitarios orientados a negocios locales.
+            </p>
+            <p>
+              Busco mi siguiente paso como <strong>Frontend Developer Jr</strong>, <strong>Full Stack Jr</strong> o en <strong>Soporte de Aplicaciones</strong>, donde pueda seguir aprendiendo y aportar desde el día uno.
+            </p>
+          </div>
+          <dl class="about__list">
+            <div>
+              <dt>Educación</dt>
+              <dd>Ing. en Desarrollo y Gestión de Software · UTXJ</dd>
+            </div>
+            <div>
+              <dt>Intereses</dt>
+              <dd>UI/UX · IA aplicada · Automatización de procesos</dd>
+            </div>
+            <div>
+              <dt>Cómo trabajo</dt>
+              <dd>Git/GitHub · APIs REST · Diseño responsivo · Aprendizaje continuo</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experiencia">
+      <div class="reveal">
+        <p class="section__eyebrow">02 — Trayectoria</p>
+        <h2 class="section__title">Experiencia</h2>
+        <p class="section__lead">Experiencia laboral y proyectos colaborativos con impacto real en operaciones y usuarios.</p>
+
+        <div class="timeline">
+          <article class="timeline__item">
+            <p class="timeline__date">05/2024 — 08/2024</p>
+            <div>
+              <h3 class="timeline__title">Desarrollador en el área de TI</h3>
+              <p class="timeline__org">Xcaret México</p>
+              <ul class="timeline__body">
+                <li>Desarrollo de un sitio web interno para gestión de información del área TI.</li>
+                <li>Módulos de asignación de horarios y control de equipos.</li>
+                <li>Soporte técnico a dispositivos y plataformas corporativas.</li>
+                <li>Capacitación a colaboradores sobre herramientas tecnológicas.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Vue.js</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">APIs REST</span>
+                <span class="tag">GitHub</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item">
+            <p class="timeline__date">09/2023 — 12/2023</p>
+            <div>
+              <h3 class="timeline__title">Sistema Web de Gestión de Recursos</h3>
+              <p class="timeline__org">Proyecto universitario</p>
+              <ul class="timeline__body">
+                <li>Formularios dinámicos y operaciones CRUD.</li>
+                <li>Integración con base de datos relacional.</li>
+                <li>Diseño responsivo para distintos dispositivos.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">GitHub</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item">
+            <p class="timeline__date">04/2023 — 08/2024</p>
+            <div>
+              <h3 class="timeline__title">Colaborador — Sazón MaXico</h3>
+              <p class="timeline__org">Proyecto universitario · Restaurante local (Xicotepec)</p>
+              <ul class="timeline__body">
+                <li>Mejora de experiencia de usuario y navegación.</li>
+                <li>Buenas prácticas de diseño web y maquetado responsivo.</li>
+                <li>Medidas básicas de seguridad en la aplicación.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">PHP</span>
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">Git</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--wide" id="proyectos">
+      <div class="reveal">
+        <p class="section__eyebrow">03 — Trabajo</p>
+        <h2 class="section__title">Proyectos destacados</h2>
+        <p class="section__lead">Selección de repositorios y productos en los que he participado. El código vive en GitHub.</p>
+
+        <div class="projects">
+          <article class="project">
+            <span class="project__index">01</span>
+            <h3 class="project__title">
+              <a href="https://github.com/Islasmar/BienesRaices" target="_blank" rel="noopener noreferrer">
+                Bienes Raíces
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+              </a>
+            </h3>
+            <p class="project__desc">Aplicación web para gestión inmobiliaria: formularios, CRUDs y enfoque en usabilidad y seguridad básica.</p>
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <span class="project__index">02</span>
+            <h3 class="project__title">
+              <a href="https://github.com/Islasmar/Front-Gimnasio" target="_blank" rel="noopener noreferrer">
+                Front Gimnasio
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+              </a>
+            </h3>
+            <p class="project__desc">Interfaz para gestión integral de gimnasio: membresías, usuarios y flujos administrativos con Vue.</p>
+            <div class="tags">
+              <span class="tag">Vue.js</span>
+              <span class="tag">Frontend</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <span class="project__index">03</span>
+            <h3 class="project__title">
+              <a href="https://github.com/Islasmar/API-Gimnasio" target="_blank" rel="noopener noreferrer">
+                API Gimnasio
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+              </a>
+            </h3>
+            <p class="project__desc">API RESTful para administración de usuarios, membresías y programación de servicios del gimnasio.</p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">REST API</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <span class="project__index">04</span>
+            <h3 class="project__title">
+              <a href="https://github.com/Yayo22124/SazonMaXico" target="_blank" rel="noopener noreferrer">
+                Sazón MaXico
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+              </a>
+            </h3>
+            <p class="project__desc">Web para restaurante de comida casera mexicana en Xicotepec. Colaboración en UX, responsivo y seguridad.</p>
+            <div class="tags">
+              <span class="tag">PHP</span>
+              <span class="tag">Web</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <span class="project__index">05</span>
+            <h3 class="project__title">
+              <a href="https://github.com/Islasmar/ProyectBot" target="_blank" rel="noopener noreferrer">
+                Meeting Bot
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+              </a>
+            </h3>
+            <p class="project__desc">Bot de reuniones con automatización de navegador (Playwright), grabación y arquitectura modular en TypeScript.</p>
+            <div class="tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Playwright</span>
+              <span class="tag">Node.js</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <span class="project__index">06</span>
+            <h3 class="project__title">
+              <a href="https://github.com/Islasmar/AquaWhatch" target="_blank" rel="noopener noreferrer">
+                AquaWhatch
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+              </a>
+            </h3>
+            <p class="project__desc">Proyecto de monitoreo / seguimiento. Explora el repositorio para detalles de implementación.</p>
+            <div class="tags">
+              <span class="tag">GitHub</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="reveal">
+        <p class="section__eyebrow">04 — Herramientas</p>
+        <h2 class="section__title">Tech stack</h2>
+        <p class="section__lead">Tecnologías con las que construyo y mantengo soluciones web.</p>
+        <div class="stack">
+          <div class="stack__group">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Vue.js</li>
+              <li>React</li>
+            </ul>
+          </div>
+          <div class="stack__group">
+            <h3>Backend</h3>
+            <ul>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>APIs REST</li>
+              <li>.NET (bases)</li>
+            </ul>
+          </div>
+          <div class="stack__group">
+            <h3>Datos</h3>
+            <ul>
+              <li>MySQL</li>
+              <li>MongoDB</li>
+              <li>Redis</li>
+            </ul>
+          </div>
+          <div class="stack__group">
+            <h3>Herramientas</h3>
+            <ul>
+              <li>Git / GitHub</li>
+              <li>Docker</li>
+              <li>Postman</li>
+              <li>Playwright</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="reveal">
+        <p class="section__eyebrow">05 — Conversemos</p>
+        <h2 class="section__title">¿Trabajamos juntos?</h2>
+        <p class="section__lead">
+          Estoy buscando oportunidades Jr. Si tienes un rol de Frontend, Full Stack o Soporte de Aplicaciones, escríbeme.
+        </p>
+        <div class="contact__box">
+          <div class="contact__links">
+            <div class="contact__link">
+              <span>Email</span>
+              <a href="mailto:marianoislas1512@gmail.com">marianoislas1512@gmail.com</a>
+            </div>
+            <div class="contact__link">
+              <span>Teléfono</span>
+              <a href="tel:+522215711450">+52 221 571 1450</a>
+            </div>
+            <div class="contact__link">
+              <span>LinkedIn</span>
+              <a href="https://www.linkedin.com/in/mariano-islas-1a4aa12b1" target="_blank" rel="noopener noreferrer">mariano-islas</a>
+            </div>
+            <div class="contact__link">
+              <span>GitHub</span>
+              <a href="https://github.com/Islasmar" target="_blank" rel="noopener noreferrer">@Islasmar</a>
+            </div>
+          </div>
+          <div class="contact__actions">
+            <a class="btn btn--primary" href="mailto:marianoislas1512@gmail.com">Enviar correo</a>
+            <a class="btn btn--ghost" href="assets/docs/CV-Mariano-Islas.pdf" download>Descargar CV (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Mariano Fajardo Islas</p>
+    <p>
+      <a href="https://github.com/Islasmar" target="_blank" rel="noopener noreferrer">GitHub</a>
+      ·
+      <a href="https://www.linkedin.com/in/mariano-islas-1a4aa12b1" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
